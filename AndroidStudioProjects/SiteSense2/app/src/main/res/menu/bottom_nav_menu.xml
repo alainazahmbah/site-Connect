@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/home"
+        android:iconTint="#fcba04"
+        android:title="Home" />
+    <item
+        android:id="@+id/nav_projects"
+        android:icon="@drawable/project"
+        android:iconTint="#fcba04"
+        android:title="Projects" />
+    <item
+        android:id="@+id/nav_forms"
+        android:icon="@drawable/contract"
+        android:iconTint="#fcba04"
+        android:title="Doc" />
+    <item
+        android:id="@+id/nav_profile"
+        android:iconTint="#fcba04"
+        android:icon="@drawable/administrator"
+        android:title="Profile"/>
+</menu>

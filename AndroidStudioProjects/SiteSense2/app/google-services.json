@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "861890775741",
+    "project_id": "site-sense-8408a",
+    "storage_bucket": "site-sense-8408a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:861890775741:android:1869c89b46a8e02f4a45d4",
+        "android_client_info": {
+          "package_name": "com.sitesense.sitesense"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEOl4Hm7hwFdmHH-PXnUAVCoU_NwTz43I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
